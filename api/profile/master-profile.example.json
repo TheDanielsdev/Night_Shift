@@ -1,0 +1,47 @@
+{
+  "name": "John Doe",
+  "email": "example@gmail.com",
+  "headline": "Senior mobile and backend engineer",
+  "summary": "Two sentences about you. Only facts you can defend in an interview.",
+  "skills": [
+    "Flutter",
+    "Dart",
+    "NestJS"
+  ],
+  "experience": [
+    {
+      "company": "Company A",
+      "role": "Role",
+      "period": "2023 - Present",
+      "bullets": [
+        {
+          "id": "a1",
+          "text": "Verified achievement with real numbers."
+        }
+      ]
+    }
+  ],
+  "targets": {
+    "titleKeywords": [
+      "flutter",
+      "mobile",
+      "backend",
+      "software engineer"
+    ],
+    "excludeKeywords": [
+      "intern",
+      "junior",
+      "unpaid"
+    ],
+    "locations": [
+      "Remote",
+      "UK",
+      "Germany",
+      "Netherlands",
+      "Canada"
+    ],
+    "needsSponsorship": true,
+    "minSeniority": "mid",
+    "notes": "Free text the scorer should respect, such as salary floor or industries to avoid."
+  }
+}
